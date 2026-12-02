@@ -101,4 +101,9 @@ gcc jangow.c -o jangow Now to make it executable: chmod +x jangow Then execute t
 
 We are root!
 
+    ls /root
+    cat /root/proof.txt
+Grab the root flag
+<img width="800" height="600" alt="VirtualBox_jangow 01_02_12_2026_15_57_03" src="https://github.com/user-attachments/assets/c0b50e08-94ed-46bf-a389-ac0841f7269b" />
 
+Privilege escalation achieved!
